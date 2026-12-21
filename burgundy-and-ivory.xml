@@ -1,0 +1,29 @@
+<CustomTheme
+    basePaletteColor="#C2A15D"
+    lockPrimary="true"
+    vibrancy="-50"
+    hueTorsion="-20"
+    font="'Segoe UI', sans-serif"
+
+    primary="#4A2028"
+    lighter10="#67353D"
+    lighter20="#F6EFE7"
+    lighter30="#FAF7F3"
+    lighter40="#FDFBF9"
+    darker10="#35161D"
+    darker20="#241015"
+>
+  <AppHeaderColors
+    background="#4A2028"
+    foreground="#FFFFFF"
+
+    backgroundHover="#5C2A34"
+    foregroundHover="#FFFFFF"
+
+    backgroundPressed="#35161D"
+    foregroundPressed="#FFFFFF"
+
+    backgroundSelected="#C2A15D"
+    foregroundSelected="#241015"
+  />
+</CustomTheme>

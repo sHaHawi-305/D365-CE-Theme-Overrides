@@ -1,0 +1,28 @@
+<CustomTheme
+    basePaletteColor="#c4ae71"
+    lockPrimary="true"
+    vibrancy="-50"
+    hueTorsion="-20"
+    font="'Segoe UI', sans-serif"
+    logoWebResource="your_logic_name_here"
+    logoTooltip="Forest Green and Antique Gold"
+
+    primary="#007A3D"
+    lighter10="#1B8F50"
+    lighter20="#E8F5EE"
+    lighter30="#F3F3F3"
+    lighter40="#F9F9F9"
+    darker10="#005C2E"
+    darker20="#003D1F"
+>
+  <AppHeaderColors
+    background="#6B5A2E"
+    foreground="#FFFFFF"
+    backgroundHover="#5A4A22"
+    foregroundHover="#FFFFFF"
+    backgroundPressed="#3D3118"
+    foregroundPressed="#FFFFFF"
+    backgroundSelected="#1B3A2D"
+    foregroundSelected="#FFFFFF"
+  />
+</CustomTheme>
